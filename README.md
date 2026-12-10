@@ -85,8 +85,6 @@ I build end-to-end web applications with **Python** on the backend and modern Ja
 | **TransitPulse** | Live TTC transit app: real-time bus map, next arrivals and trip planning; installable as a PWA | TypeScript · React · Vercel |
 | **Azure Retail Data Pipeline** | Retail data pipeline on Azure with Power BI reporting | Azure · Python · Power BI |
 
-> 🔗 Links to each repo are pinned below.
-
 ---
 
 ## 🤝 Let's Connect
